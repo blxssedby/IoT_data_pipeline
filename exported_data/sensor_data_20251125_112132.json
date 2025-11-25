@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "device_id": "TEST_DEVICE",
+    "value_temperature": 25.5,
+    "value_humidity": 60.0,
+    "received_at": "2025-11-25 08:21:16"
+  }
+]
